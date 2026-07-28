@@ -13,3 +13,4 @@ class Solution {
             sArr[s.charAt(i)-'a']++;
             if(i>=wSize){
                 sArr[s.charAt(i-wSize)-'a']--;
+            }
