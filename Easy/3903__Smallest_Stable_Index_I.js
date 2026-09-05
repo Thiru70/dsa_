@@ -1,6 +1,6 @@
 
 class Solution {
     public int firstStableIndex(int[] nums, int k) {
-        int n=n
+        int n=nums.le
     }
 }
